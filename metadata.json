@@ -1,0 +1,8 @@
+
+{
+  "name": "CognitAI Kid",
+  "description": "An interactive, child-friendly AI companion that helps kids aged 6-10 learn through stories, games, and conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
